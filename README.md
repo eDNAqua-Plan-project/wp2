@@ -1,5 +1,12 @@
 # eDNAqua-Plan WP2
-The eDNAqua-Plan is plan for a European eDNA digital ecosystem for the next generation of aquatic biodiversity monitoring. 
+
+> **Repository archived: Project completed**
+>
+> The eDNAqua-Plan project has concluded, and this repository is no longer actively maintained. It is preserved for reference and reproducibility purposes. No further updates, bug fixes, or support are expected.
+>
+> Thank you to everyone who contributed to the project!
+
+The eDNAqua-Plan is plan for a European eDNA digital ecosystem for the next generation of aquatic biodiversity monitoring.
 The code and data contributing to the activities of WP2 are present here.
 
 Several papers were also written based on data and analysis from this work page.
